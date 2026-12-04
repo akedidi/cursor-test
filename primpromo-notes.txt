@@ -1,0 +1,39 @@
+RETOURS SUR LA MAQUETTE – PROMETÉ
+
+1. LIBELLÉS ET IDENTITÉ VISUELLE
+
+- Remplacer « CE1 » par « CEI » sur l'ensemble de la maquette.
+- Remplacer le logo situé en haut à gauche par celui de Prometé.
+
+2. UI/UX ET PARCOURS UTILISATEUR
+
+- Positionner les boutons de validation de préférence en haut des écrans plutôt qu'en bas.
+- Conserver la frise chronologique d'avancement des dossiers en haut de l'interface.
+- Simuler un écran de connexion (login) et le parcours d'un utilisateur ayant un rôle de responsable sur les différents écrans de la maquette.
+- Afficher des bandeaux d'alerte lorsque des échéances approchent (par exemple, 15 jours avant expiration).
+- Rendre les statuts des checklists modifiables : en cours, OK, à risque, etc. La liste exhaustive des statuts reste à confirmer.
+
+3. ÉVOLUTIONS FONCTIONNELLES ET MÉTIER
+
+- Gestion des opérations / Vue d'ensemble : ajouter l'historique des passages en comité ainsi que les dates associées. Envisager de remplacer le bloc « Actions rapides » par ce suivi des comités.
+- Data Room / Prix et conditions : ajouter la date d'échéance de la promesse et prévoir une alerte en cas d'expiration imminente.
+- Budget : ajouter un tableau d'alertes mettant en évidence les dépassements budgétaires, notamment les dépassements de frais.
+- Bilan de promotion : revoir l'articulation avec le budget. C'est le budget qui doit faire partie du bilan de promotion, et non l'inverse.
+- Plan financier : intégrer cette fonctionnalité dans le périmètre de la phase 2, la maquette actuelle couvrant uniquement la phase 1 du workflow.
+
+4. WORKFLOW, JALONS ET VALIDATIONS
+
+- Étendre progressivement le périmètre de la maquette à la phase 2.
+- Revoir la représentation du workflow en distinguant les jalons métier des actions de validation.
+- Pour la phase 1, c'est la signature de la promesse qui fait foi. La validation du comité CEI n'est pas requise pour clôturer cette phase.
+- Représenter la signature de la promesse comme le jalon marquant la validation de la phase 1.
+- Vérifier le positionnement des validations en comité dans les autres étapes du workflow.
+- Clarifier les rôles et responsabilités des utilisateurs : qui valide quoi, à quelle étape et avec quels droits ?
+
+5. POINTS À CONFIRMER AVEC LE MÉTIER
+
+- Les profils utilisateurs, leurs responsabilités et leurs droits de validation.
+- Les étapes nécessitant un passage ou une validation en comité, ainsi que le rôle exact du comité CEI.
+- Le périmètre fonctionnel détaillé de la phase 2.
+- La liste exhaustive des statuts des checklists.
+- Les règles et seuils de déclenchement des alertes d'échéance et des alertes budgétaires (J-15 étant une proposition pour les échéances).
