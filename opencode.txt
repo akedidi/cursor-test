@@ -1,0 +1,3 @@
+https://api.servicesessentials.ibm.com/v1
+
+sk-lLh7GH0yJiTHJ5dpoBZ6jw
