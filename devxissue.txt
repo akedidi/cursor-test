@@ -1,0 +1,3 @@
+url=$(awk '/^curl -L / {print $3; exit}' /usr/local/bin/iaconfig.sh | sed 's/\$TAG/master/g; s/\\//g')
+
+curl -sS -L --max-time 30 -o /dev/null -w 'HTTP: %{http_code}\nType: %{content_type}\n' "$url"
